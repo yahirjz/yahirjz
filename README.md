@@ -11,4 +11,4 @@ Passionate about building scalable web applications and ensuring information sys
 ### Tech Stack
 - **Frontend:** React (v19), Next.js (v15/16), TypeScript.
 - **Backend:** Node.js, Python (FastAPI).
-- **Database & Tools:** PostgreSQL, Supabase, Docker, AWS (S3, Amplify, Lamba, API Gateway, SQS, SNS DynamoDB).
+- **Database & Tools:** PostgreSQL, Supabase, Docker, Kubernetes, AWS (S3, Amplify, Lamba, API Gateway, SQS, SNS DynamoDB).
