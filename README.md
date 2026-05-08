@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there, I'm Jaime Jair 👋
 
-<!--
-**yahirjz/yahirjz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Fullstack Developer & CISA Certified Professional based in Mexico. 
+Passionate about building scalable web applications and ensuring information systems security.
 
-Here are some ideas to get you started:
+- 🚀 Currently focusing on building robust applications with **React, Next.js, and TypeScript**.
+- 🔐 Certified Information Systems Auditor (**CISA**) with a focus on tech-compliance.
+- 🏗️ Strong interest in Cloud Infrastructure (AWS) and DevOps (Docker & GitHub Actions).
+- 🏊 Outside of coding, you’ll find me practicing my butterfly stroke at the pool or at the gym.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+- **Frontend:** React (v19), Next.js (v15/16), TypeScript.
+- **Backend:** Node.js, Python (FastAPI).
+- **Database & Tools:** PostgreSQL, Supabase, Docker, AWS (S3, Amplify, Lamba, API Gateway, SQS, SNS DynamoDB).
