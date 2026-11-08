@@ -43,5 +43,5 @@ Currently under active development.
 
 ##  Connect with me
 
-**Portfolio:** jaimejair.dev  
-**LinkedIn:** linkedin.com/in/jaime-jair-rodriguez-juarez-82494b317/
+**Portfolio:** https://jaimejair.dev  
+**LinkedIn:** https://linkedin.com/in/jaime-jair-rodriguez-juarez-82494b317/
