@@ -43,5 +43,5 @@ Currently under active development.
 
 ##  Connect with me
 
-**Portfolio:** portafolio-next-js-psi.vercel.app  
+**Portfolio:** jaimejair.dev  
 **LinkedIn:** linkedin.com/in/jaime-jair-rodriguez-juarez-82494b317/
